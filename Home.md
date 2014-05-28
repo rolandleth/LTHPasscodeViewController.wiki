@@ -1,1 +1,1 @@
-Welcome to the LTHPasscodeViewController wiki!
+For now I will use this as a change log.
