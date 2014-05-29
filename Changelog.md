@@ -7,4 +7,4 @@
 
 Please swap the deprecated methods with the suggested ones; I will remove them in the next release.
 
-#### Thanks to everyone for the help and all the suggestions that found their way in this version!
+#### Thanks to everyone for the help and all the suggestions that found their way into this version!
