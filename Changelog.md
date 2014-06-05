@@ -1,3 +1,10 @@
+# 3.0.2
+* Renamed `SFHFKeychainUtils` to `LTHKeychainUtils` due to the possibility of conflicts with a version already present in the project. `LTHKeychainUtils` differs from the original library only by being ARC-compliant, so all the rights and thanks go to the original author, [Buzz Anders](https://github.com/ldandersen).
+
+# 3.0.1
+* Added `+deletePasscodeAndClose`.
+* Improved doc a bit.
+
 # 3.0.0
 
 * Transformed all macros and constants into public properties. They were created before turning the control into a pod and the idea was to ease the init, but since I created the pod I never realized they get overwritten when updating.
