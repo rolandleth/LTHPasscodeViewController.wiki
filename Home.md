@@ -1,3 +1,11 @@
+# 3.1.2
+* Fixed a bug where closing the app reset the failed attempts counter.
+* Improved failed attempts logic: it now doesn’t reset unless when password is entered successfully, or app is killed.
+* Removed deprecated methods.
+
+# 3.1.1
+Pushing the view wasn't handling rotation.
+
 # 3.1.0
 New customizable strings:
 > * enterOldPasscodeString - The string displayed when changing the passcode.
@@ -8,8 +16,6 @@ New customizable strings:
 * enterNewPasscodeString - The string displayed when asking for a new passcode.
 * reenterPasscodeString - The string displayed when asking for the passcode confirmation (enabling).
 * reenterNewPasscodeString - The string displayed when asking for the passcode confirmation (changing)
-
-#### Final notice about the deprecated methods. Please change them with the suggested ones.
 
 # 3.0.2
 Renamed `SFHFKeychainUtils` to `LTHKeychainUtils` due to the possibility of conflicts with a version already present in the project. `LTHKeychainUtils` differs from the original library only by being ARC-compliant, so all the rights and thanks go to the original author, [Buzz Anders](https://github.com/ldandersen).
