@@ -1,3 +1,9 @@
+# 3.1.4
+* View frame now takes into account status bar visibility. Nothing major or visible, it was just 20px shorter at the bottom, under the keyboard.
+
+# 3.1.3
+* Fixed a localization problem with enter new passcode.
+
 # 3.1.2
 * Fixed a bug where closing the app reset the failed attempts counter.
 * Improved failed attempts logic: it now doesn’t reset unless when password is entered successfully, or app is killed.
