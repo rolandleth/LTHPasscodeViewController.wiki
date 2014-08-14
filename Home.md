@@ -1,3 +1,6 @@
+# 3.1.5
+* fix bug where keyboard does not appear on iOS6
+
 # 3.1.4
 * View frame now takes into account status bar visibility. Nothing major or visible, it was just 20px shorter at the bottom, under the keyboard.
 
