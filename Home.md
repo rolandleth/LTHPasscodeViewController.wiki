@@ -1,4 +1,4 @@
-# 3.1.5
+# 3.1.6
 * Fixed #72 (Opening lock screen in landscape).
 
 # 3.1.5
