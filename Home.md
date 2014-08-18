@@ -1,5 +1,5 @@
 # 3.1.5
-* Fixed #72.
+* Fixed #72 (Opening lock screen in landscape).
 
 # 3.1.5
 * Fixed a bug where keyboard did not appear on iOS6.
