@@ -1,4 +1,7 @@
 # 3.1.5
+* Fixed #72.
+
+# 3.1.5
 * Fixed a bug where keyboard did not appear on iOS6.
 
 # 3.1.4
