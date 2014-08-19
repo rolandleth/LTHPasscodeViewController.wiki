@@ -1,3 +1,6 @@
+# 3.1.7
+* Moved the dismissal call before calling the `passcodeWasEnteredSuccessfully` delegate method.
+
 # 3.1.6
 * Fixed #72 (Opening lock screen in landscape).
 
