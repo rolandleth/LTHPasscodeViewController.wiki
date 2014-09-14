@@ -1,3 +1,9 @@
+# 3.1.9
+* Removed redundant code.
+
+# 3.1.8
+* iOS 8 fixes.
+
 # 3.1.7
 * Moved the dismissal call before calling the `passcodeWasEnteredSuccessfully` delegate method.
 
