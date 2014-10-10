@@ -1,3 +1,6 @@
+# 3.2.0
+* Fixed #80 (crash when opening the app with turn off view opened).
+
 # 3.1.9
 * Removed redundant code.
 
