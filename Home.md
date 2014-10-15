@@ -1,3 +1,6 @@
+# 3.2.1
+* Fixed #74 (iPad and iOS 8 layout fixes).
+
 # 3.2.0
 * Fixed #80 (crash when opening the app with turn off view opened).
 
