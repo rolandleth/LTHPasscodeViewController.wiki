@@ -1,3 +1,6 @@
+# 3.3.0
+* TouchID support.
+
 # 3.2.1
 * Fixed #74 (iPad and iOS 8 layout fixes).
 
