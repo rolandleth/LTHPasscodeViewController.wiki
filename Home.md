@@ -1,3 +1,9 @@
+# 3.3.2
+* Closed #68 (Added a close method).
+
+# 3.3.1
+* Fixes.
+
 # 3.3.0
 * TouchID support.
 
