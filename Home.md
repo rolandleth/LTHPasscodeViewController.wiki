@@ -1,3 +1,6 @@
+# 3.3.3
+* Spanish translations corrections.
+
 # 3.3.2
 * Closed #68 (Added a close method).
 
