@@ -1,3 +1,7 @@
+# 3.4.0
+* Korean translations.
+* Preprocessor macro to disable TouchID on simulator.
+
 # 3.3.3
 * Spanish translations corrections.
 
