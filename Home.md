@@ -1,7 +1,7 @@
 # 3.5.0
 * Czech localization.
 * Closed #78 (Passcode can be beaten by killing the app).
-* Changed some `performSelectorOnMainThread` to `dispatch_async`.
+* Changed some `performSelectorOnMainThread` calls to `dispatch_async`.
 
 # 3.4.0
 * Korean localization.
