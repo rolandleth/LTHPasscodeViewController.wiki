@@ -1,5 +1,10 @@
+# 3.5.0
+* Czech localization.
+* Closed #78 (Passcode can be beaten by killing the app).
+* Changed some `performSelectorOnMainThread` to `dispatch_async`.
+
 # 3.4.0
-* Korean translations.
+* Korean localization.
 * Preprocessor macro to disable TouchID on simulator.
 
 # 3.3.3
@@ -15,10 +20,10 @@
 * TouchID support.
 
 # 3.2.1
-* Fixed #74 (iPad and iOS 8 layout fixes).
+* Closed #74 (iPad and iOS 8 layout fixes).
 
 # 3.2.0
-* Fixed #80 (crash when opening the app with turn off view opened).
+* Closed #80 (crash when opening the app with turn off view opened).
 
 # 3.1.9
 * Removed redundant code.
@@ -30,7 +35,7 @@
 * Moved the dismissal call before calling the `passcodeWasEnteredSuccessfully` delegate method.
 
 # 3.1.6
-* Fixed #72 (Opening lock screen in landscape).
+* Closed #72 (Opening lock screen in landscape).
 
 # 3.1.5
 * Fixed a bug where keyboard did not appear on iOS6.
