@@ -1,4 +1,8 @@
 # 3.5.0
+* Portugese localization.
+* Closed #95 (Posibility to subclass).
+
+# 3.5.0
 * Czech localization.
 * Closed #78 (Passcode can be beaten by killing the app).
 * Changed some `performSelectorOnMainThread` calls to `dispatch_async`.
