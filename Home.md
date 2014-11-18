@@ -1,3 +1,7 @@
+# 3.6.1
+* Ability to change the "Enter passcode" vertical offset.
+* Ability to add an image as the view's background.
+
 # 3.6.0
 * Portugese localization.
 * Closed #95 (Posibility to subclass).
