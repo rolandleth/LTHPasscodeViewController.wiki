@@ -1,5 +1,5 @@
 # 3.6.2
-* Hide animatingView and dismiss keyboard when using TouchID.
+* Hide animatingView and dismiss keyboard when using TouchID (Closed #99).
 
 # 3.6.1
 * Ability to change the "Enter passcode" vertical offset.
@@ -7,11 +7,11 @@
 
 # 3.6.0
 * Portugese localization.
-* Closed #95 (Posibility to subclass).
+* Posibility to subclass (Closed #95).
 
 # 3.5.0
 * Czech localization.
-* Closed #78 (Passcode can be beaten by killing the app).
+* Passcode can be beaten by killing the app (Closed #78).
 * Changed some `performSelectorOnMainThread` calls to `dispatch_async`.
 
 # 3.4.0
@@ -22,7 +22,7 @@
 * Spanish translations corrections.
 
 # 3.3.2
-* Closed #68 (Added a close method).
+* Added a close method (Closed #68).
 
 # 3.3.1
 * Fixes.
@@ -31,10 +31,10 @@
 * TouchID support.
 
 # 3.2.1
-* Closed #74 (iPad and iOS 8 layout fixes).
+* iPad and iOS 8 layout fixes (Closed #74).
 
 # 3.2.0
-* Closed #80 (crash when opening the app with turn off view opened).
+* Crash when opening the app with turn off view opened (Closed #80).
 
 # 3.1.9
 * Removed redundant code.
@@ -46,7 +46,7 @@
 * Moved the dismissal call before calling the `passcodeWasEnteredSuccessfully` delegate method.
 
 # 3.1.6
-* Closed #72 (Opening lock screen in landscape).
+* Opening lock screen in landscape (Closed #72).
 
 # 3.1.5
 * Fixed a bug where keyboard did not appear on iOS6.
@@ -92,4 +92,4 @@ Renamed `SFHFKeychainUtils` to `LTHKeychainUtils` due to the possibility of conf
 
 Please swap the deprecated methods with the suggested ones; I will remove them in the next release.
 
-#### Thanks to everyone for the help and all the suggestions that found their way into this version!
+#### Thanks to everyone for the help and all the suggestions that found their way into this library!
