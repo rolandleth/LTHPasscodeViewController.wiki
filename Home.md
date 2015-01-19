@@ -1,5 +1,5 @@
 # 3.6.3
-* Moved the `_addObservers` from `init` to `viewWillAppear` (Possible fix for #74)
+* Moved the `_addObservers` from `init` to `viewWillAppear` (Possible fix for #74).
 
 # 3.6.2
 * Hide animatingView and dismiss keyboard when using TouchID (Closed #99).
