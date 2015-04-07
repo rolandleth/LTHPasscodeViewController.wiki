@@ -1,3 +1,7 @@
+# 3.6.4
+* Dutch translations.
+* Animations for failed attemp.
+
 # 3.6.3
 * Moved the `_addObservers` from `init` to `viewWillAppear` (Possible fix for #74).
 
