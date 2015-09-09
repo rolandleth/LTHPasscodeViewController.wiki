@@ -1,6 +1,6 @@
 # 3.6.6
 * Italian localization.
-* Added flag for showing the left `barButton`.
+* Added flag for showing the `leftBarButton`.
 
 # 3.6.5
 * Reduced observe count for application notifications.
