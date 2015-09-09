@@ -1,3 +1,10 @@
+# 3.6.6
+* Italian localization.
+* Added flag for showing the left `barButton`.
+
+# 3.6.5
+* Reduced observe count for application notifications.
+
 # 3.6.4
 * Dutch translations.
 * Animations for failed attemp.
