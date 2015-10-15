@@ -2,6 +2,7 @@
 * Navigation bar fixes.
 * Logout button offset fix.
 * Translation updates / fixes.
+* Project update and `supportedInterfaceOrientations` fix.
 
 # 3.6.6
 * Italian localization.
