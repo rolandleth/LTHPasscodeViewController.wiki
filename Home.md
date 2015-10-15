@@ -1,3 +1,7 @@
+# 3.6.7
+* Navigation bar fixes.
+* Logout button offset fix.
+
 # 3.6.6
 * Italian localization.
 * Added flag for showing the `leftBarButton`.
