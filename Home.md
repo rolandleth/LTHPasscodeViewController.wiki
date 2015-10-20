@@ -1,3 +1,7 @@
+# 3.6.8
+* Rotation fixes (Closed #74 and #102).
+* Fixed crash related to `UIInterfaceOrientationMaskPortrait` (Closed #129).
+
 # 3.6.7
 * Navigation bar fixes.
 * Logout button offset fix.
