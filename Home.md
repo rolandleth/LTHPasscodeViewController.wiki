@@ -1,6 +1,6 @@
 # 3.6.8
-* Rotation fixes (Closed #74 and #102).
-* Fixed crash related to `UIInterfaceOrientationMaskPortrait` (Closed #129).
+* Rotation fixes (Closed [#74](https://github.com/rolandleth/LTHPasscodeViewController/issues/74) and [#102](https://github.com/rolandleth/LTHPasscodeViewController/issues/102)).
+* Fixed crash related to `UIInterfaceOrientationMaskPortrait` (Closed [#129](https://github.com/rolandleth/LTHPasscodeViewController/issues/129)).
 
 # 3.6.7
 * Navigation bar fixes.
