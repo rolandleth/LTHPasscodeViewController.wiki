@@ -1,3 +1,12 @@
+# 3.7.1
+* Fixed number of failed attempts logic. It now checks if `numberOfFailedAttempts >= maxNumberOfFailedAttemptsAllowed` instead of `==`.
+
+# 3.7.0
+* `isSimple` is now saved in user defaults and initialized from there, instead of `NO`.
+
+# 3.6.9
+* Added all localization files inside a bundle.
+
 # 3.6.8
 * Rotation fixes (Closed [#74](https://github.com/rolandleth/LTHPasscodeViewController/issues/74) and [#102](https://github.com/rolandleth/LTHPasscodeViewController/issues/102)).
 * Fixed crash related to `UIInterfaceOrientationMaskPortrait` (Closed [#129](https://github.com/rolandleth/LTHPasscodeViewController/issues/129)).
