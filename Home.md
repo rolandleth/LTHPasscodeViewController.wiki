@@ -1,3 +1,17 @@
+# 3.7.4
+* Fixed the logout button disappearing when canceling TouchID.
+* Renamed all occurrences of *navbar* with *navBar*.
+* Added a macro for the previous `mainWindow` local variable, because now it's used in more than one place.
+
+# 3.7.3
+* Made `allowUnlockWithTouchID` customizable.
+* Realigned indentation to 4 spaces.
+* Cosmetic improvements.
+* Typo fixes.
+
+# 3.7.2
+* Added README and CHANGELOG to the pod.
+
 # 3.7.1
 * Fixed number of failed attempts logic. It now checks if `numberOfFailedAttempts >= maxNumberOfFailedAttemptsAllowed` instead of `==`.
 
