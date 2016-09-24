@@ -1,0 +1,1 @@
+Changelog moved inside CHANGELOG.md
