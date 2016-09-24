@@ -1,1 +1,1 @@
-Changelog moved inside CHANGELOG.md
+Changelog moved inside [CHANGELOG.md](https://github.com/rolandleth/LTHPasscodeViewController/blob/master/CHANGELOG.md)
